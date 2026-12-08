@@ -1,0 +1,26 @@
+issue_type,line,pattern,impact,recovery_difficulty
+Config-Dependent Inclusion,203,if ( boundary_layer == boundary_layer_um,Boundary layer config dependence,Medium
+Conditional Empty Flag,208,empty = (.not.,Field presence/absence varies by config,High
+Conditional Empty Flag,210,empty = (.not.,Field presence/absence varies by config,High
+Conditional Empty Flag,212,empty = (.not.,Field presence/absence varies by config,High
+Conditional Checkpoint,272,if (surface == surface_jules .and. l_albedo_obs) then checkpoint_flag = .true. else checkpoint_flag ,Field checkpoint status varies by config,High
+Config-Dependent Inclusion,272,if (surface == surface_jules,Surface config dependence,Medium
+Conditional Empty Flag,278,empty = (.not.,Field presence/absence varies by config,High
+Conditional Empty Flag,280,empty = (.not.,Field presence/absence varies by config,High
+Conditional Checkpoint,314,if (radiation == radiation_socrates .and. & topography /= topography_flat) then checkpoint_flag = .t,Field checkpoint status varies by config,High
+Config-Dependent Inclusion,314,if (radiation == radiation_socrates,Radiation config dependence,Medium
+Conditional Checkpoint,326,if (radiation == radiation_socrates .and. & topography == topography_horizon) then checkpoint_flag =,Field checkpoint status varies by config,High
+Conditional Empty Flag,554,empty = (.not.,Field presence/absence varies by config,High
+Conditional Empty Flag,562,empty = (.not.,Field presence/absence varies by config,High
+Conditional Empty Flag,565,empty = (.not.,Field presence/absence varies by config,High
+Conditional Empty Flag,568,empty = (.not.,Field presence/absence varies by config,High
+Conditional Empty Flag,571,empty = (.not.,Field presence/absence varies by config,High
+Conditional Checkpoint,622,if (boundary_layer == boundary_layer_um .or. & surface == surface_jules .or. & orographic_drag == or,Field checkpoint status varies by config,High
+Conditional Checkpoint,648,if (boundary_layer == boundary_layer_um) then checkpoint_flag = .true. else checkpoint_flag = .false,Field checkpoint status varies by config,High
+Conditional Checkpoint,748,if (bl_scheme == bl_scheme_HoC .and. shcu_buoy) then checkpoint_flag = .true. else checkpoint_flag =,Field checkpoint status varies by config,High
+Conditional Checkpoint,787,if (convection == convection_um) then checkpoint_flag = .true. else checkpoint_flag = .false. end if,Field checkpoint status varies by config,High
+Conditional Checkpoint,876,if (cloud == cloud_um) then checkpoint_flag = .true. else checkpoint_flag = .false. end if,Field checkpoint status varies by config,High
+Conditional Checkpoint,921,if (surface == surface_jules) then checkpoint_flag = .true. else checkpoint_flag = .false. end if,Field checkpoint status varies by config,High
+Conditional Checkpoint,1104,if (surface == surface_jules) then checkpoint_flag = .true. else checkpoint_flag = .false. end if,Field checkpoint status varies by config,High
+Conditional Checkpoint,1172,if (surface == surface_jules) then checkpoint_flag = .true. else checkpoint_flag = .false. end if,Field checkpoint status varies by config,High
+Conditional Checkpoint,1841,if (aerosol == aerosol_um .and. glomap_mode == glomap_mode_ukca) then checkpoint_flag = .true. else ,Field checkpoint status varies by config,High

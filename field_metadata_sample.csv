@@ -1,0 +1,16 @@
+field_id,long_name,unit,grid_ref,collection,checkpoint,empty,function_space,2d_field,advection,condition,comment
+a_sat_frac,saturated_fraction_a_parameter,1,face,soil,Variable,No,No,No,No,,
+albedo_obs_vis,observed_visible_albedo,1,face,radiation,Variable,No,No,No,No,if (surface == surface_jules .and. l_albedo_obs) then,"2D fields, might need checkpointing"
+cl,mass_fraction_of_chloride_radical_in_air,kg kg-1,full_level_face_grid,chemistry,,Variable,No,No,Yes,,
+csul,mass_fraction_of_carbonyl_sulphide_in_air,kg kg-1,full_level_face_grid,chemistry,,Variable,No,No,Yes,,
+emiss_bc_fossil,tendency_of_atmosphere_mass_content_of_black_carbo,kg m-2 s-1,face,aerosol,Variable,Variable,No,No,No,,"2D fields, might need checkpointing"
+emiss_so2_nat,tendency_of_atmosphere_mass_content_of_sulfur_diox,kg m-2 s-1,full_level_face_grid,aerosol,Variable,Variable,No,No,No,,"3D fields, might need checkpointing - flags set above"
+hcn,mass_fraction_of_hydrogen_cyanide_in_air,kg kg-1,full_level_face_grid,chemistry,,Variable,No,No,No,,
+lumped_br,mass_fraction_of_lumped_br_as_bromine_monoxide_in_,kg kg-1,full_level_face_grid,chemistry,,Variable,No,No,Yes,,
+meco3h,mass_fraction_of_peroxy_acetic_acid_in_air,kg kg-1,full_level_face_grid,chemistry,,Variable,No,No,Yes,,
+n_nuc_sol,nucleation_soluble_mode_number,1,var_full_face_grid,aerosol,,Variable,No,No,Yes,,Nucleation soluble H2SO4 aerosol mmr
+oh,mass_fraction_of_hydroxyl_radical_in_air,kg kg-1,full_level_face_grid,chemistry,,Variable,No,No,Yes,,Special case: ozone from radiation_fields is used instead
+pvol_su_cor_sol,partial_volume_of_h2so4_in_coarse_soluble_mode_mod,m3,var_full_face_grid,aerosol,Variable,No,Yes,No,No,,Partial volume component Black Carbon Coarse mode (Soluble)
+slope_angle,surface_slope_elevation_angle,radian,face,radiation,Variable,No,No,No,No,,Fields that need checkpointing for the topographic correctio
+soil_roughness,soil_surface_roughness_length,m,face,soil,Variable,No,No,No,No,if (surface == surface_jules) then,"2D fields, might need checkpointing"
+sw_heating_rate_rts,shortwave_heating_rate_radiative_timestep,K s-1,full_level_face_grid,radiation,Variable,No,No,No,No,,3D fields
